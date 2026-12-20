@@ -1,2 +1,40 @@
-# tenhou-rank-simulator
-Tenhou Sanma Rank Promotion Probability Simulator
+
+# 天鳳 昇段確率シミュレーター
+
+天鳳三人麻雀の七段～十段を対象とした
+昇段確率シミュレーターです。
+
+## 主な機能
+
+- 鳳凰卓固定モード
+- 特上卓固定モード
+- 最適選択モード
+- pt別昇段確率の計算
+- 最適な卓の選択
+- 平均着順・安定段位の算出
+- 昇段確率グラフ
+- CSVダウンロード
+- 過去10回分の計算結果比較
+
+## 計算方法
+
+マルコフ連鎖およびマルコフ決定過程を使用。
+
+最適選択モードでは、現在ptに応じて
+鳳凰卓・特上卓のうち昇段確率が高い卓を選択します。
+
+## 起動方法
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## 使用技術
+
+- Python
+- Streamlit
+- NumPy
+- SciPy
+- Pandas
+- Plotly
